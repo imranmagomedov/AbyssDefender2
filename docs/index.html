@@ -78,7 +78,7 @@
             cheerpjCreateDisplay(656, 758, wrap);
             const dir = window.location.pathname.replace(/\/[^/]*$/, "");
             status.style.display = "none";
-            await cheerpjRunJar("/app" + dir + "/AbyssDefender.jar");
+            await cheerpjRunJar("/app" + dir + "/AbyssDefender.jar", "--web");
         } catch (err) {
             status.innerHTML = "Yukleme hatasi: " + err.message + "<br/>Sayfayi HTTP sunucusu veya GitHub Pages uzerinden acin.";
         }
